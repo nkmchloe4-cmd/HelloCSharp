@@ -1,0 +1,14 @@
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\bin\Debug\net8.0\HelloCSharp1.exe
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\bin\Debug\net8.0\HelloCSharp1.deps.json
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\bin\Debug\net8.0\HelloCSharp1.runtimeconfig.json
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\bin\Debug\net8.0\HelloCSharp1.dll
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\bin\Debug\net8.0\HelloCSharp1.pdb
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.AssemblyInfoInputs.cache
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.AssemblyInfo.cs
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.csproj.CoreCompileInputs.cache
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.dll
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\refint\HelloCSharp1.dll
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.pdb
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\HelloCSharp1.genruntimeconfig.cache
+C:\Users\nakam\source\repos\HelloCSharp1\HelloCSharp1\obj\Debug\net8.0\ref\HelloCSharp1.dll
